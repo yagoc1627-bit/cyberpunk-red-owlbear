@@ -1,0 +1,13 @@
+{
+  "name": "Ficha de Rua — Cyberpunk RED",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "description": "Ficha independente e responsiva para organizar personagens Cyberpunk RED no Owlbear Rodeo.",
+  "action": {
+    "title": "Ficha de Rua",
+    "icon": "./icon.svg",
+    "popover": "./index.html",
+    "width": 440,
+    "height": 720
+  }
+}
